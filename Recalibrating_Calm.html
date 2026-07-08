@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Recalibrating Calm — an emotional design case study</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500&family=Lora:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 3rem 1.5rem;
+    background: #DEDAD0;
+    font-family: 'Space Grotesk', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+  }
+
+  .deck-header {
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    color: #56695A;
+  }
+
+  .deck-header h1 {
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    margin: 0 0 0.4rem;
+    color: #262A24;
+  }
+
+  .deck-header p {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    margin: 0;
+  }
+
+  .slide {
+    position: relative;
+    width: 100%;
+    max-width: 700px;
+    aspect-ratio: 1 / 1;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(38,42,36,0.18);
+  }
+
+  .slide img.bg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  .gif-overlay {
+    position: absolute;
+    left: 9.0%;
+    width: 16.667%;
+    height: 35.833%;
+    object-fit: cover;
+    border-radius: 7%;
+  }
+
+  .slide.s5 .gif-overlay { top: 57.333%; }
+  .slide.s6 .gif-overlay { top: 16.5%; }
+
+  .hint {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: #56695A;
+    opacity: 0.8;
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+    margin-top: -1.5rem;
+  }
+
+  footer {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: #56695A;
+    opacity: 0.7;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+  }
+</style>
+</head>
+<body>
+
+  <div class="deck-header">
+    <p>an emotional design case study</p>
+    <h1>Recalibrating Calm</h1>
+  </div>
+
+  <div class="slide s1">
+    <img class="bg" src="assets/1__Intro.png" alt="Slide 1: Intro">
+  </div>
+
+  <div class="slide s2">
+    <img class="bg" src="assets/2__Family_Plan.png" alt="Slide 2: Family Plan problem">
+  </div>
+
+  <div class="slide s3">
+    <img class="bg" src="assets/3_Streak_Tracker.png" alt="Slide 3: Streak Tracker problem">
+  </div>
+
+  <div class="slide s4">
+    <img class="bg" src="assets/4__Personalization.png" alt="Slide 4: Personalization problem">
+  </div>
+
+  <div class="slide s5">
+    <img class="bg" src="assets/5__Take_a_Breath.png" alt="Slide 5: Take a Breath opportunity">
+    <img class="gif-overlay" src="assets/breath_animated.gif" alt="animated breathing screen">
+  </div>
+  <p class="hint">↑ animated breathing screen plays automatically</p>
+
+  <div class="slide s6">
+    <img class="bg" src="assets/6__Breath_Bubble.png" alt="Slide 6: Breath Bubble opportunity">
+    <img class="gif-overlay" src="assets/breath_reminder_bubble.gif" alt="animated breath reminder bubble">
+  </div>
+  <p class="hint">↑ animated reminder bubble plays automatically</p>
+
+  <div class="slide s7">
+    <img class="bg" src="assets/7__Conclusion.png" alt="Slide 7: Conclusion">
+  </div>
+
+  <footer>Recalibrating Calm — 7 / 7</footer>
+
+</body>
+</html>
